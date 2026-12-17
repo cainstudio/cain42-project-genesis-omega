@@ -7,6 +7,8 @@ Issued by FIRME AI CORPORATION, 16 December 2026. This is a summary of the direc
 **Central test:** give an earlier improver and a later one the same starting system, tasks, budget and evaluation. Ask which produces the better improvement. Better task scores alone do not count.
 
 ## Levels
+**Replaced on 17 December 2026 by the eight levels in [QUALIFICATION_LADDER.md](QUALIFICATION_LADDER.md).** The first version is kept below.
+
 Each is earned separately. Passing one does not award the next.
 
 | Level | Meaning |

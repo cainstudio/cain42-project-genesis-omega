@@ -7,7 +7,8 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 ## What is here (17 December 2026)
 | | Status |
 |---|---|
-| [Mission and success levels](MISSION.md) | Fixed |
+| [Mission](MISSION.md) | Extended 17 December by the owner's Genesis ∞ directive |
+| [Qualification ladder](QUALIFICATION_LADDER.md): eight levels, and what first, second and third order mean | Public before any IMPROVER-1 final score was opened |
 | [Competitor report](competitors/COMPETITOR_INTELLIGENCE_REPORT.md): 16 papers, 14 repositories | Version 1. **On this question CAIN-42 is behind Hyperagents**, which reports a positive same-start result |
 | [Known weaknesses](BOTTLENECKS.md): what earlier studies already explained, and what is still open | Version 1 |
 | [Design review of the two improver tests](reviews/REVIEW_V15_before_freeze.md) | Done before any final run. It found a random-number flaw in one test, since fixed |

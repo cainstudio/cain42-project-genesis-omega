@@ -13,6 +13,12 @@
    "state": "fixed"
   },
   {
+   "id": "qualification-ladder",
+   "file": "QUALIFICATION_LADDER.md",
+   "state": "fixed before any IMPROVER-1 final score was opened",
+   "levels": 8
+  },
+  {
    "id": "competitors",
    "file": "competitors/COMPETITOR_INTELLIGENCE_REPORT.md",
    "state": "version 1",
