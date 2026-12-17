@@ -50,6 +50,13 @@
    "state": "development scores, not results"
   },
   {
+   "id": "cie-1",
+   "repository": "https://github.com/cainstudio/cain42-cie-1-inheritance-study",
+   "commit": "94bdd8ab387f15d88afd7600cf31f65929cceda7",
+   "state": "published: 9 of 13 supported; T8, T9, T11, T12 not supported",
+   "locked_rescore_matches": true
+  },
+  {
    "id": "improver-tests",
    "state": "IMPROVER-1 plan frozen 2026-12-17T01:52Z, 24 final lineages; sister test paused",
    "final_runs_started": true,

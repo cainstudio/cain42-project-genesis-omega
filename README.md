@@ -14,6 +14,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 | [Independent scorer and hidden seed](reviews/rescore/COMMITMENT.md) for the lead improver test | Fixed before any final run. The first scorer had a bug: see [Correction 1](reviews/rescore/CORRECTION_1.md) |
 | **[IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test)**, the lead same-start test | Plan and code public 01:53 UTC, 17 December, before any final run. 24 final lineages running. No result yet |
 | [IMPROVER-1 development scores](evidence/improver1-development/README.md) | Not results. Early signs point to **no** on the main question |
+| [CIE-1 inheritance study](https://github.com/cainstudio/cain42-cie-1-inheritance-study) | **Published: 9 of 13 planned tests supported.** Inheriting earlier finds paid off when the world stayed the same. Inheriting trust in its learning methods (second order) did not. The public verdicts match the ones this reviewer locked |
 | Sister test, with improvers written as small programs | Paused: its compute count needs a fix first |
 | [Outside benchmark](evidence/ext1-development/README.md): the improvers tune a solver for one public RSI-Exam task | In development, paused. The sealed scorer has not been used |
 
