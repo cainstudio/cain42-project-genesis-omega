@@ -45,15 +45,23 @@
    "state": "final analysis fixed before any final run"
   },
   {
+   "id": "improver1-development",
+   "file": "evidence/improver1-development/README.md",
+   "state": "development scores, not results"
+  },
+  {
    "id": "improver-tests",
-   "state": "in development",
-   "final_runs_started": false
+   "state": "IMPROVER-1 plan frozen 2026-12-17T01:52Z, 24 final lineages; sister test paused",
+   "final_runs_started": true,
+   "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
+   "plan_commit": "47b0169a8cf665d26926dda14c40a78b3ccee483"
   },
   {
    "id": "ext-1",
    "description": "frozen improvers tune a solver for the public RSI-Exam task feeder_phase_impedance_inversion",
-   "state": "in development",
-   "sealed_scorer_used": false
+   "state": "in development, paused",
+   "sealed_scorer_used": false,
+   "file": "evidence/ext1-development/README.md"
   }
  ]
 }

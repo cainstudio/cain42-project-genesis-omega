@@ -2,7 +2,7 @@
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-**The question: can CAIN-42 build an improver that is better at producing further improvements than the one before it? Not shown yet.** The deciding tests are still being prepared, and their results will be published here or linked from here, whatever they show.
+**The question: can CAIN-42 build an improver that is better at producing further improvements than the one before it? Not shown yet.** The deciding test has a frozen plan but no result yet. Results will be published here or linked from here, whatever they show.
 
 ## What is here (17 December 2026)
 | | Status |
@@ -12,8 +12,10 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 | [Known weaknesses](BOTTLENECKS.md): what earlier studies already explained, and what is still open | Version 1 |
 | [Design review of the two improver tests](reviews/REVIEW_V15_before_freeze.md) | Done before any final run. It found a random-number flaw in one test, since fixed |
 | [Independent scorer and hidden seed](reviews/rescore/COMMITMENT.md) for the lead improver test | Fixed before any final run. The first scorer had a bug: see [Correction 1](reviews/rescore/CORRECTION_1.md) |
-| Two same-start improver tests | In development. No final run yet |
-| Outside benchmark: the improvers tune a method on one public RSI-Exam task | In development. The sealed scorer has not been used |
+| **[IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test)**, the lead same-start test | Plan and code public 01:53 UTC, 17 December, before any final run. 24 final lineages running. No result yet |
+| [IMPROVER-1 development scores](evidence/improver1-development/README.md) | Not results. Early signs point to **no** on the main question |
+| Sister test, with improvers written as small programs | Paused: its compute count needs a fix first |
+| [Outside benchmark](evidence/ext1-development/README.md): the improvers tune a solver for one public RSI-Exam task | In development, paused. The sealed scorer has not been used |
 
 `index.json` is the machine-readable version of this table.
 
