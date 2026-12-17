@@ -52,7 +52,7 @@
   {
    "id": "cie-1",
    "repository": "https://github.com/cainstudio/cain42-cie-1-inheritance-study",
-   "commit": "94bdd8ab387f15d88afd7600cf31f65929cceda7",
+   "commit": "9c325586505c6f3e0a73f303c389846ba9795660",
    "state": "published: 9 of 13 supported; T8, T9, T11, T12 not supported",
    "locked_rescore_matches": true
   },
