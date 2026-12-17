@@ -40,6 +40,11 @@
    "state": "corrects rescore-commitment; before any final run"
   },
   {
+   "id": "rescore-addendum-2",
+   "file": "reviews/rescore/ADDENDUM_2.md",
+   "state": "final analysis fixed before any final run"
+  },
+  {
    "id": "improver-tests",
    "state": "in development",
    "final_runs_started": false
