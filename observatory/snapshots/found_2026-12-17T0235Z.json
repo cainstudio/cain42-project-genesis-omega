@@ -1,0 +1,4158 @@
+{
+ "run": "2026-12-17T0235Z",
+ "since": "2026-11-17",
+ "queries": [
+  "recursive self-improvement",
+  "self-improving agents",
+  "agent harness evolution",
+  "self-evolving agents",
+  "automated algorithm discovery",
+  "open-ended evolution language model",
+  "meta-learning optimizer discovery",
+  "automated scientific discovery agents"
+ ],
+ "status": {
+  "arxiv": {
+   "recursive self-improvement": 40,
+   "self-improving agents": 40,
+   "agent harness evolution": 4,
+   "self-evolving agents": 40,
+   "automated algorithm discovery": 8,
+   "open-ended evolution language model": 0,
+   "meta-learning optimizer discovery": 0,
+   "automated scientific discovery agents": 0
+  },
+  "huggingface": {
+   "recursive self-improvement": 120,
+   "self-improving agents": 120,
+   "agent harness evolution": 120,
+   "self-evolving agents": 120,
+   "automated algorithm discovery": 120,
+   "open-ended evolution language model": 120,
+   "meta-learning optimizer discovery": 120,
+   "automated scientific discovery agents": 120
+  },
+  "github": {
+   "recursive self-improvement": 20,
+   "self-improving agents": 20,
+   "agent harness evolution": 5,
+   "self-evolving agents": 20,
+   "automated algorithm discovery": 0,
+   "open-ended evolution language model": 0,
+   "meta-learning optimizer discovery": 0,
+   "automated scientific discovery agents": 0
+  },
+  "openreview": {
+   "recursive self-improvement": 25,
+   "self-improving agents": 25,
+   "agent harness evolution": 25,
+   "self-evolving agents": 25,
+   "automated algorithm discovery": 25,
+   "open-ended evolution language model": 25,
+   "meta-learning optimizer discovery": 25,
+   "automated scientific discovery agents": 25
+  },
+  "crossref": {
+   "recursive self-improvement": 20,
+   "self-improving agents": 20,
+   "agent harness evolution": 20,
+   "self-evolving agents": 20,
+   "automated algorithm discovery": 20,
+   "open-ended evolution language model": 20,
+   "meta-learning optimizer discovery": 20,
+   "automated scientific discovery agents": 20
+  },
+  "semanticscholar": {
+   "recursive self-improvement": "failed: HTTPError 429",
+   "self-improving agents": "failed: HTTPError 429",
+   "agent harness evolution": "failed: HTTPError 429",
+   "self-evolving agents": "failed: HTTPError 429",
+   "automated algorithm discovery": "failed: HTTPError 429",
+   "open-ended evolution language model": 25,
+   "meta-learning optimizer discovery": "failed: HTTPError 429",
+   "automated scientific discovery agents": "failed: HTTPError 429"
+  }
+ },
+ "found": [
+  {
+   "source": "huggingface",
+   "id": "2611.26806",
+   "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+   "date": "2026-11-19",
+   "url": "https://huggingface.co/papers/2611.26806",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents",
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.12681/eadd/63027",
+   "title": "Towards causal discovery via automated machine learning",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.12681/eadd/63027",
+   "matched": [
+    "automated algorithm discovery",
+    "meta-learning optimizer discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.18769",
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/papers/2612.18769",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents",
+    "agent harness evolution"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0459",
+   "title": "Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0459",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents",
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0842",
+   "title": "EvoX: Meta-Evolution for Automated Discovery",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0842",
+   "matched": [
+    "automated algorithm discovery",
+    "meta-learning optimizer discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.58532/nbennurngbv6s2b1c2",
+   "title": "ENGINEERING INTELLIGENCE: AUTOMATED FEATURE DISCOVERY AND MODEL SCALING",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.58532/nbennurngbv6s2b1c2",
+   "matched": [
+    "automated algorithm discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/s10515-026-00706-w",
+   "title": "A meta-feature benchmark dataset for causal discovery algorithm selection",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1007/s10515-026-00706-w",
+   "matched": [
+    "automated algorithm discovery",
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202605.1547.v2",
+   "title": "A Survey on Recursive Self-Improvement in Healthcare AI Agents",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.20944/preprints202605.1547.v2",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202611.1563.v2",
+   "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.20944/preprints202611.1563.v2",
+   "matched": [
+    "recursive self-improvement",
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.55041/ijsrem69287",
+   "title": "Generative AI Based Personalised Event Discovery and Automated Planning",
+   "date": "2026-11-21",
+   "url": "https://doi.org/10.55041/ijsrem69287",
+   "matched": [
+    "automated algorithm discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/icnp70509.2026.11782954",
+   "title": "AutoNetSim: Intent-Driven Wireless Network Experimentation with Self-Evolving Agents",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1109/icnp70509.2026.11782954",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1121/2.0002395",
+   "title": "Automated electrode layout discovery for piezoelectric microphone optimization",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1121/2.0002395",
+   "matched": [
+    "automated algorithm discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1201/9781003671046-10",
+   "title": "Deep Learning Architectures for Physics and Scientific Discovery",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1201/9781003671046-10",
+   "matched": [
+    "meta-learning optimizer discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.36706",
+   "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+   "date": "2026-11-26",
+   "url": "https://huggingface.co/papers/2611.36706",
+   "matched": [
+    "self-improving agents",
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.37168",
+   "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+   "date": "2026-11-27",
+   "url": "https://huggingface.co/papers/2611.37168",
+   "matched": [
+    "recursive self-improvement",
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/s11229-026-05843-z",
+   "title": "Self-knowing and self-observing agents",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1007/s11229-026-05843-z",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.39809",
+   "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/papers/2611.39809",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.07455",
+   "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/papers/2612.07455",
+   "matched": [
+    "agent harness evolution",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202612.0332.v1",
+   "title": "RSI-Harness: Optimizing the Harness Optimizer via Recursive Self-Improvement",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.20944/preprints202612.0332.v1",
+   "matched": [
+    "recursive self-improvement",
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.66238/jsshi.v2i3.68",
+   "title": "Personalized Self-Evolving Language Model Agents through Execution-Feedback Retrieval Learning",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.66238/jsshi.v2i3.68",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.15230",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "date": "2026-12-09",
+   "url": "https://huggingface.co/papers/2612.15230",
+   "matched": [
+    "recursive self-improvement",
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.18769v1",
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18769v1",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.18668v3",
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18668v3",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.18128v1",
+   "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18128v1",
+   "matched": [
+    "recursive self-improvement",
+    "self-improving agents"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0284",
+   "title": "Training Agents to Self-Report Misbehavior",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0284",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0431",
+   "title": "Dr. Zero: Self-Evolving Search Agents without Training Data",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0431",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0145",
+   "title": "EvoSkill: Automated Skill Discovery for Multi-Agent Systems",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0145",
+   "matched": [
+    "automated algorithm discovery",
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/netcrypt70801.2026.11822284",
+   "title": "Self-Reflection Agents for Self-Regularizing Federated Learning",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1109/netcrypt70801.2026.11822284",
+   "matched": [
+    "self-improving agents",
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.23219v1",
+   "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+   "date": "2026-11-17",
+   "url": "http://arxiv.org/abs/2611.23219v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.23068v1",
+   "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+   "date": "2026-11-17",
+   "url": "http://arxiv.org/abs/2611.23068v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.23067v1",
+   "title": "Values Shape What Self-Improving Coding Agents Build",
+   "date": "2026-11-17",
+   "url": "http://arxiv.org/abs/2611.23067v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.22299v1",
+   "title": "Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses",
+   "date": "2026-11-17",
+   "url": "http://arxiv.org/abs/2611.22299v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.22164",
+   "title": "HandRSI: Recursive Self-Improvement for Hand Pose Estimation",
+   "date": "2026-11-17",
+   "url": "https://huggingface.co/papers/2611.22164",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.21152",
+   "title": "From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop",
+   "date": "2026-11-17",
+   "url": "https://huggingface.co/papers/2611.21152",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.23068",
+   "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+   "date": "2026-11-17",
+   "url": "https://huggingface.co/papers/2611.23068",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.22299",
+   "title": "Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses",
+   "date": "2026-11-17",
+   "url": "https://huggingface.co/papers/2611.22299",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/eiect71327.2026.11771994",
+   "title": "An Evidence-Driven Dual-Channel Liveness Detection Reliability Harness for LLM Agent Tool Execution",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1109/eiect71327.2026.11771994",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1145/3829340.3842164",
+   "title": "ShaderAgent: Self-Evolving Agentic Procedural Material Generation",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1145/3829340.3842164",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1021/acscentsci.6c01736",
+   "title": "Firefly-Geni: Automated Iteration-Guided Generative Discovery of Thermally Activated Delayed Fluorescence Molecules",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1021/acscentsci.6c01736",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.65109/qsrw1908",
+   "title": "Automated unit testing intelligent agents in PDT",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.65109/qsrw1908",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1038/d41586-026-03772-y",
+   "title": "Is academia’s risk-averse culture stifling scientific discovery?",
+   "date": "2026-11-17",
+   "url": "https://doi.org/10.1038/d41586-026-03772-y",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "e63bdaa2d1bac03fdb4b1c1fdac1b68f37847710",
+   "title": "The Jedi Mind Trick: Edited Conversations, Refusals Without Memory, and Who Pays the Most to Correct a Language Model",
+   "date": "2026-11-17",
+   "url": "https://www.semanticscholar.org/paper/e63bdaa2d1bac03fdb4b1c1fdac1b68f37847710",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.24578",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/papers/2611.24578",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.24077",
+   "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/papers/2611.24077",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.24651",
+   "title": "Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/papers/2611.24651",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.24590",
+   "title": "Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/papers/2611.24590",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "beita6969/BaseRSI",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "date": "2026-11-18",
+   "url": "https://github.com/beita6969/BaseRSI",
+   "stars": 71,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "OpenRSI-Foundation/OpenRSI-AI-Infra-Bench",
+   "title": "OpenRSI-AI-Infra-Bench benchmarks recursive self-improvement (RSI) in real AI serving systems.",
+   "date": "2026-11-18",
+   "url": "https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench",
+   "stars": 42,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "starsholic/AeroRSI",
+   "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
+   "date": "2026-11-18",
+   "url": "https://github.com/starsholic/AeroRSI",
+   "stars": 25,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "billybasass/Toaster-Loop",
+   "title": "Local, self-improving agent system: built-in agent orchestration against locally served models, with LoRA fine-tuning (SFT/DPO/GRPO) and GGUF export built in. Everything runs on one machine over loopb",
+   "date": "2026-11-18",
+   "url": "https://github.com/billybasass/Toaster-Loop",
+   "stars": 2,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/978-981-96-8165-5_157-1",
+   "title": "Puma Optimizer",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1007/978-981-96-8165-5_157-1",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/978-981-96-8165-5_159-1",
+   "title": "Stochastic Paint Optimizer",
+   "date": "2026-11-18",
+   "url": "https://doi.org/10.1007/978-981-96-8165-5_159-1",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "0faacc70b1cebebdc6542b7ce5c433441313068b",
+   "title": "OpenKAGE: Open-Ended Lifelong Learning in the Open World via Knowledge-Sharing Agent-Group Evolution",
+   "date": "2026-11-18",
+   "url": "https://www.semanticscholar.org/paper/0faacc70b1cebebdc6542b7ce5c433441313068b",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.25429v1",
+   "title": "Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills",
+   "date": "2026-11-19",
+   "url": "http://arxiv.org/abs/2611.25429v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.22432",
+   "title": "Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness",
+   "date": "2026-11-19",
+   "url": "https://huggingface.co/papers/2611.22432",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "REAL-Lab-NU/MedicalRSI",
+   "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+   "date": "2026-11-19",
+   "url": "https://github.com/REAL-Lab-NU/MedicalRSI",
+   "stars": 18,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "yue-zeng-yue/rsi-research-hub",
+   "title": "A research hub for Recursive Self-Improvement, Agent Harness Evolution, Meta-Learning, and Model–Harness Co-Evolution.",
+   "date": "2026-11-19",
+   "url": "https://github.com/yue-zeng-yue/rsi-research-hub",
+   "stars": 2,
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "BUAA-Self-Evolving/EvoLink-Bench",
+   "title": "A benchmark for evaluating self-evolving agents in long-horizon interdependent task streams",
+   "date": "2026-11-19",
+   "url": "https://github.com/BUAA-Self-Evolving/EvoLink-Bench",
+   "stars": 11,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/cases67668.2026.00066",
+   "title": "Recursive Self-Programming Quantum Learning",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1109/cases67668.2026.00066",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7706922",
+   "title": "Securing and Auditing Long-Horizon LLM Agents: State-transfer Auditing and Controls in the Agent Harness",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.2139/ssrn.7706922",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1103/physics.19.s144",
+   "title": "Efficient Algorithm Slashes Pulsar Discovery Time",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1103/physics.19.s144",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1061/9780784486948.227",
+   "title": "Research on Automated Algorithm-Based Traffic Congestion Detection Technology for Expressways",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1061/9780784486948.227",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1787/a4db82c9-en",
+   "title": "Identifying teachers’ recommendations in TALIS 2024 open-ended responses",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.1787/a4db82c9-en",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.68321/1g7qyk30",
+   "title": "IMPLEMENTASI DISCOVERY LEARNING UNTUK MENCIPTAKAN PEMBELAJARAN YANG MENYENANGKAN",
+   "date": "2026-11-19",
+   "url": "https://doi.org/10.68321/1g7qyk30",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.27499",
+   "title": "NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation",
+   "date": "2026-11-20",
+   "url": "https://huggingface.co/papers/2611.27499",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.27116",
+   "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
+   "date": "2026-11-20",
+   "url": "https://huggingface.co/papers/2611.27116",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.28244",
+   "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+   "date": "2026-11-20",
+   "url": "https://huggingface.co/papers/2611.28244",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202611.1879.v1",
+   "title": "From Recursive Self-Improvement to Human-AI Reciprocal Improvement",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.20944/preprints202611.1879.v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.55041/ijcope.v2i11.118",
+   "title": "Intelligent Orchestration for Automated Attack Surface Management: A Comprehensive Survey of AI Agents, Adaptive Security Assessment, and Vulnerability Discovery",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.55041/ijcope.v2i11.118",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "c5a637b0ec9ce080077bb9160b2f60f31d5cf023",
+   "title": "PromptTTSD: Controllable Text to Spoken Dialogue Synthesis with Open-Ended Text Descriptions",
+   "date": "2026-11-20",
+   "url": "https://www.semanticscholar.org/paper/c5a637b0ec9ce080077bb9160b2f60f31d5cf023",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.06049",
+   "title": "Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement",
+   "date": "2026-11-21",
+   "url": "https://huggingface.co/papers/2611.06049",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.28833",
+   "title": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?",
+   "date": "2026-11-21",
+   "url": "https://huggingface.co/papers/2611.28833",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.28574",
+   "title": "EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries",
+   "date": "2026-11-21",
+   "url": "https://huggingface.co/papers/2611.28574",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "jsyzc2019/svl-agent",
+   "title": "会自建判据、自我纠错、持续生长的开放生命体 Agent：证据即免疫系统，四信条自律；不宣称 L3，终裁权归用户。 ｜ An open-ended, self-evolving agent that builds its own falsifiable judgment environment — evidence as immune system, four creeds, honest limi",
+   "date": "2026-11-21",
+   "url": "https://github.com/jsyzc2019/svl-agent",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "deosiree/GenericAgent",
+   "title": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+   "date": "2026-11-21",
+   "url": "https://github.com/deosiree/GenericAgent",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.29306v1",
+   "title": "DoppelVet: Comparative Safety Verification for Self-Evolving Agents",
+   "date": "2026-11-22",
+   "url": "http://arxiv.org/abs/2611.29306v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.29513",
+   "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+   "date": "2026-11-22",
+   "url": "https://huggingface.co/papers/2611.29513",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.25214",
+   "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+   "date": "2026-11-22",
+   "url": "https://huggingface.co/papers/2611.25214",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "orangejustin/awesome-rsi-receipts",
+   "title": "What changed, what held up, and what broke in self-improving agents.",
+   "date": "2026-11-22",
+   "url": "https://github.com/orangejustin/awesome-rsi-receipts",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "Palmer-C/understanding-self-evolving-agents",
+   "title": "《深入理解自进化 Agent》书稿、教学示例与离线复算工具",
+   "date": "2026-11-22",
+   "url": "https://github.com/Palmer-C/understanding-self-evolving-agents",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.83842/federatedleakno",
+   "title": "Federated Learning: Knowledge Discovery",
+   "date": "2026-11-22",
+   "url": "https://doi.org/10.83842/federatedleakno",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.31098v2",
+   "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+   "date": "2026-11-23",
+   "url": "http://arxiv.org/abs/2611.31098v2",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.30962v1",
+   "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+   "date": "2026-11-23",
+   "url": "http://arxiv.org/abs/2611.30962v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.30965",
+   "title": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/papers/2611.30965",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.27689",
+   "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/papers/2611.27689",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.30287",
+   "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/papers/2611.30287",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.30962",
+   "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/papers/2611.30962",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "yujiew012/Best-PaperWriting",
+   "title": "End-to-end computer science top-tier paper writing, publication-grade academic plotting, and self-evolving agent skill.",
+   "date": "2026-11-23",
+   "url": "https://github.com/yujiew012/Best-PaperWriting",
+   "stars": 3,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.65161/recfxm1gkwiof5qo6",
+   "title": "From Rule-Based to Self-Improving Agents: The Evolution of AI Price Collusion",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.65161/recfxm1gkwiof5qo6",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1177/29777984261508298",
+   "title": "Autonomy in Cognitive Assemblages: Reconfiguring Human–Algorithm Relations in Automated Driving",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1177/29777984261508298",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.61255/jupiter.v4i3.1231",
+   "title": "Enhancing Students' Creativity and Social Studies Learning Outcomes through Discovery Learning",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.61255/jupiter.v4i3.1231",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.neunet.2026.109944",
+   "title": "Meta learning with byte language models",
+   "date": "2026-11-23",
+   "url": "https://doi.org/10.1016/j.neunet.2026.109944",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "8c31696783b7c20bbb73a487bbf93d8b7230f4dd",
+   "title": "Habitats: A Framework for Open-Ended Evolution of Agent Objectives",
+   "date": "2026-11-23",
+   "url": "https://www.semanticscholar.org/paper/8c31696783b7c20bbb73a487bbf93d8b7230f4dd",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.32185v2",
+   "title": "OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation",
+   "date": "2026-11-24",
+   "url": "http://arxiv.org/abs/2611.32185v2",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "DriveRSI/DriveRSI",
+   "title": "Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+   "date": "2026-11-24",
+   "url": "https://github.com/DriveRSI/DriveRSI",
+   "stars": 12,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "gongye19/rsi-platform",
+   "title": "RSI Platform: an experiment console for agent harness evolution, built on HarnessLens.",
+   "date": "2026-11-24",
+   "url": "https://github.com/gongye19/rsi-platform",
+   "stars": 0,
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "shanhenianyuan/KernelPrism",
+   "title": "Unified intelligent platform for domestic-GPU operator optimization: LLM-driven 8-stage kernel dev loop for Ascend/Lingspeed/Metax; self-evolving, agent-callable.",
+   "date": "2026-11-24",
+   "url": "https://github.com/shanhenianyuan/KernelPrism",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1021/acs.jctc.6c01808.s001",
+   "title": "FermiLink: An Agent Harness for Multidomain Scientific Simulations",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.1021/acs.jctc.6c01808.s001",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7726478",
+   "title": "Deliberation-Gated MCTS: A Hybrid Reasoning Algorithm for Automated Optimization Modeling",
+   "date": "2026-11-24",
+   "url": "https://doi.org/10.2139/ssrn.7726478",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "7faab18a8cfe0d88cb0485b2435a18e825c06068",
+   "title": "CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery",
+   "date": "2026-11-24",
+   "url": "https://www.semanticscholar.org/paper/7faab18a8cfe0d88cb0485b2435a18e825c06068",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.34400v2",
+   "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+   "date": "2026-11-25",
+   "url": "http://arxiv.org/abs/2611.34400v2",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.34398v1",
+   "title": "When Skills Fail to Compose: Compatibility and Retention in Language Models",
+   "date": "2026-11-25",
+   "url": "http://arxiv.org/abs/2611.34398v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.34675",
+   "title": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/papers/2611.34675",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.33757",
+   "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/papers/2611.33757",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.34400",
+   "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/papers/2611.34400",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.33966",
+   "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/papers/2611.33966",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "eelbaz/Recursive-Self-Improving-Loopers",
+   "title": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+   "date": "2026-11-25",
+   "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+   "stars": 665,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "heloanc/heloanc",
+   "title": "Zhonghui Xie | Self-evolving agents and AI evaluation",
+   "date": "2026-11-25",
+   "url": "https://github.com/heloanc/heloanc",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.5040/9798216505976.ch-01",
+   "title": "The Harness Racing World",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.5040/9798216505976.ch-01",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.5040/9798216505976",
+   "title": "Gender, Work, and Harness Racing",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.5040/9798216505976",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/978-981-92-8140-4_9",
+   "title": "VitaMem: Validity-Guided Task Evolving Memory for Long-Horizon LLM Agents",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1007/978-981-92-8140-4_9",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.5244/c.40.106",
+   "title": "ADAM: Self-Refining Open-Ended Detection via Language Reasoning and Visual Synthesis",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.5244/c.40.106",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.treopn.2026.10.006",
+   "title": "How intrinsic motivation underlies embodied open-ended behavior",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1016/j.treopn.2026.10.006",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/smc63593.2026.11788170",
+   "title": "Stability-Aware Reinforcement Learning for Formulaic Alpha Discovery",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1109/smc63593.2026.11788170",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.59350/006j4-08x44",
+   "title": "Rewriting Scientific Software with Agents",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.59350/006j4-08x44",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1201/9781003671046-11",
+   "title": "Generative Models, Optimization, and AI-Driven Scientific Discovery",
+   "date": "2026-11-25",
+   "url": "https://doi.org/10.1201/9781003671046-11",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "uanu2002/TT-RSI",
+   "title": "Official repo for \"Beyond Self-Consistency: Recursive Self-Improvement at Test Time\" (TT-RSI)",
+   "date": "2026-11-26",
+   "url": "https://github.com/uanu2002/TT-RSI",
+   "stars": 43,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "real2worlds2real/real2worlds2real",
+   "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+   "date": "2026-11-26",
+   "url": "https://github.com/real2worlds2real/real2worlds2real",
+   "stars": 355,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "travisim/awesome-self-improving-agents",
+   "title": "Curated map, framework registry, and benchmark suite for self-improving AI agents: memory, reflection, skill synthesis, self-verification, and self-generated training data.",
+   "date": "2026-11-26",
+   "url": "https://github.com/travisim/awesome-self-improving-agents",
+   "stars": 4,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "insait-institute/LensDesigner",
+   "title": "[NeurIPS 2026] LensDesigner: A Self-Improving Agent for Optical Lens Design",
+   "date": "2026-11-26",
+   "url": "https://github.com/insait-institute/LensDesigner",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "fangzr/Awesome-AI-Glasses",
+   "title": "Survey & paper list: AI Glasses as Lifelong Assistants - First-Person Sensing, Memory, and Self-Evolution. 336 works on egocentric sensing, personal memory, self-evolving agents, systems, datasets and",
+   "date": "2026-11-26",
+   "url": "https://github.com/fangzr/Awesome-AI-Glasses",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.66977/xsci.2611.004s",
+   "title": "From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026)",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.66977/xsci.2611.004s",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.55737/qjss.vii-vi.26651",
+   "title": "Self-Compassion, Self-Improvement and Personality Traits among Young Adults: A Correlational Study",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.55737/qjss.vii-vi.26651",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.21203/rs.3.rs-11345178/v1",
+   "title": "Chemia: An LLM-Powered Automated Machine Learning Framework for Chemistry and Materials Discovery",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.21203/rs.3.rs-11345178/v1",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1002/jum.65_70556",
+   "title": "Automated Pulmonary Lung Disease Severity Assessment Using an Unsupervised Learning Algorithm",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1002/jum.65_70556",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.37168v1",
+   "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+   "date": "2026-11-27",
+   "url": "http://arxiv.org/abs/2611.37168v1",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.36802v1",
+   "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+   "date": "2026-11-27",
+   "url": "http://arxiv.org/abs/2611.36802v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.37495",
+   "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+   "date": "2026-11-27",
+   "url": "https://huggingface.co/papers/2611.37495",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "WhiteVentral/RECAST-code",
+   "title": "Training code for RECAST: Training-Based Recursive Self-Improvement in VideoLLM.",
+   "date": "2026-11-27",
+   "url": "https://github.com/WhiteVentral/RECAST-code",
+   "stars": 10,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "sanjivjha/agent-engineering-course",
+   "title": "Hands-on course: AI agents from one LLM call to harnesses, evals and self-improving agents. Runs offline.",
+   "date": "2026-11-27",
+   "url": "https://github.com/sanjivjha/agent-engineering-course",
+   "stars": 2,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "LiquidLava1990/trident-organism",
+   "title": "A small self-improving agent that runs forever on your own computer against a local model, in a sandbox, with a dashboard.",
+   "date": "2026-11-27",
+   "url": "https://github.com/LiquidLava1990/trident-organism",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.21428/36973002.e0ba5ff3",
+   "title": "Recursive self-improvement in artificial intelligence: to what end and under whose control?",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.21428/36973002.e0ba5ff3",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31605/phy.v7i1.4702",
+   "title": "PENGARUH MODEL DISCOVERY LEARNING TERHADAP MOTIVASI BELAJAR",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.31605/phy.v7i1.4702",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31234/osf.io/fs8c4_v2",
+   "title": "Meta-learning attentional strategies in multidimensional reinforcement learning",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.31234/osf.io/fs8c4_v2",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.3390/biomimetics11120861",
+   "title": "Dynamic Adaptive Search and Historical Learning Gray Langurs Optimizer for Complex Engineering Design Problems",
+   "date": "2026-11-27",
+   "url": "https://doi.org/10.3390/biomimetics11120861",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "ae487b3649ca2bcc2458d3d75fa9a06d3423f4e6",
+   "title": "Evaluating human-in-the-loop approaches for the automated coding of open-ended pedagogical content knowledge measures",
+   "date": "2026-11-27",
+   "url": "https://www.semanticscholar.org/paper/ae487b3649ca2bcc2458d3d75fa9a06d3423f4e6",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.39123v1",
+   "title": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+   "date": "2026-11-28",
+   "url": "http://arxiv.org/abs/2611.39123v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.38479",
+   "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
+   "date": "2026-11-28",
+   "url": "https://huggingface.co/papers/2611.38479",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "openJiuwen-ai/co-rsi",
+   "title": "CO-RSI is a framework for recursive self-improvement in AI systems, designed to evolve artifacts, agent harnesses, and models together and to compare improvement algorithms under consistent evaluation",
+   "date": "2026-11-28",
+   "url": "https://github.com/openJiuwen-ai/co-rsi",
+   "stars": 23,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "5a0ce98a5d91cd9e2e07e6ffde0a5879f9dbd989",
+   "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
+   "date": "2026-11-28",
+   "url": "https://www.semanticscholar.org/paper/5a0ce98a5d91cd9e2e07e6ffde0a5879f9dbd989",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "322d7120876d5ae3c198850dc93c2857dd866dc1",
+   "title": "Beyond Aggregate Performance: The Tests of Large Language Model Performance on Professional Banking Tasks",
+   "date": "2026-11-28",
+   "url": "https://www.semanticscholar.org/paper/322d7120876d5ae3c198850dc93c2857dd866dc1",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "57e3ce5709a52ae1a9c3498e5832514a58a5f0c4",
+   "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
+   "date": "2026-11-29",
+   "url": "https://www.semanticscholar.org/paper/57e3ce5709a52ae1a9c3498e5832514a58a5f0c4",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.00500v1",
+   "title": "Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks",
+   "date": "2026-11-30",
+   "url": "http://arxiv.org/abs/2612.00500v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2611.40568v1",
+   "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+   "date": "2026-11-30",
+   "url": "http://arxiv.org/abs/2611.40568v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.40408",
+   "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.40408",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.40749",
+   "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.40749",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.41697",
+   "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.41697",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.41879",
+   "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.41879",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.40798",
+   "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.40798",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.40627",
+   "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/papers/2611.40627",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "Coolnextai/RSIGames-Play",
+   "title": "Open-source framework for game-playing agents that improve across episodes. A learning layer turns game receipts into conditional, evidence-backed rules and feeds them back into the harness — the mode",
+   "date": "2026-11-30",
+   "url": "https://github.com/Coolnextai/RSIGames-Play",
+   "stars": 12,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "AlayaLab/AgentAssemble",
+   "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+   "date": "2026-11-30",
+   "url": "https://github.com/AlayaLab/AgentAssemble",
+   "stars": 16,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.66977/xsci.2611.006y",
+   "title": "A Standalone Theory of Dimension-Free Certified Quotient Intelligence, Sound-Native Ambient Computing, Post-7G Planetary Sensing, and Autonomous Recursive Self-Improvement",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.66977/xsci.2611.006y",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/tpami.2026.3758290",
+   "title": "AgentHealer: Self-Healing Defense Against Tool-Invocation Hijacking in LLM Agents",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1109/tpami.2026.3758290",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.softx.2026.103266",
+   "title": "DottedPatternLens: A visual analytics tool for automated pattern discovery in dotted charts",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1016/j.softx.2026.103266",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1037/0000519-005",
+   "title": "Exercise 3. Open-ended questions.",
+   "date": "2026-11-30",
+   "url": "https://doi.org/10.1037/0000519-005",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.02376v2",
+   "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+   "date": "2026-12-01",
+   "url": "http://arxiv.org/abs/2612.02376v2",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.02741",
+   "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/papers/2612.02741",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "snayrouz/self-improving-harness",
+   "title": "A small, readable implementation of a self-improving agent harness with gated modular evolution (after arXiv:2611.22299).",
+   "date": "2026-12-01",
+   "url": "https://github.com/snayrouz/self-improving-harness",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.26434/chemrxiv.15013084/v1",
+   "title": "An Agentic Recursive Self-Improvement Workflow Finds Competitive Models in the OpenADMET Time-Dependent Cytochrome P450 Challenge",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.26434/chemrxiv.15013084/v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1145/3801927.3858413",
+   "title": "Memory as Middleware for Self-Improving AI Agents",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1145/3801927.3858413",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/icme66108.2026.11791443",
+   "title": "Benchmarking and Improving Abstract Visual Reasoning via Multimodal Self-Refinement",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1109/icme66108.2026.11791443",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1002/stvr.70034",
+   "title": "In the Presence of Enemies: Improving RL Driving Agents With Adversarial Testing and Retraining",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1002/stvr.70034",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1145/3801927.3858649",
+   "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1145/3801927.3858649",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/access.2026.3759054",
+   "title": "HyCube-Motif: A Parallel Deterministic Motif Discovery Algorithm on Hypercube Topology",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1109/access.2026.3759054",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/cymaen69506.2026.11798555",
+   "title": "A Challenge-Driven Taxonomy and Decision Framework for Optimizer Selection in Modern Machine Learning",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1109/cymaen69506.2026.11798555",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/icme66108.2026.11791476",
+   "title": "PRGCD: Probabilistic Representation Learning for Generalized Category Discovery",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1109/icme66108.2026.11791476",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1145/3860539",
+   "title": "VulnBridge: Program Semantics Guided Agents for Vulnerability Discovery",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1145/3860539",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "f5d237ea13493c4c4d8db2d8b0666916ce294a06",
+   "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing",
+   "date": "2026-12-01",
+   "url": "https://www.semanticscholar.org/paper/f5d237ea13493c4c4d8db2d8b0666916ce294a06",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "a361b06fedb1988985841fb517a81c12a9db9298",
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "date": "2026-12-01",
+   "url": "https://www.semanticscholar.org/paper/a361b06fedb1988985841fb517a81c12a9db9298",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "9286f57710abc6ee0187251e8be5fb96c3db614d",
+   "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+   "date": "2026-12-01",
+   "url": "https://www.semanticscholar.org/paper/9286f57710abc6ee0187251e8be5fb96c3db614d",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.19114v1",
+   "title": "Domain as a service in self-evolving ocean acoustic agents: Application and practice",
+   "date": "2026-12-02",
+   "url": "http://arxiv.org/abs/2612.19114v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2611.31117",
+   "title": "Self-Upgrading Embodied Agents",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/papers/2611.31117",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.03276",
+   "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/papers/2612.03276",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.04338",
+   "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/papers/2612.04338",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.02376",
+   "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/papers/2612.02376",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "XWang20/Auditing-Harness-Tampering",
+   "title": "Auditing Harness Tampering in Self-Improving Agents (AAAI 2027)",
+   "date": "2026-12-02",
+   "url": "https://github.com/XWang20/Auditing-Harness-Tampering",
+   "stars": 0,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "Godeex/Agent-Safe-Rooted",
+   "title": "Self-Evolving Agent Safety",
+   "date": "2026-12-02",
+   "url": "https://github.com/Godeex/Agent-Safe-Rooted",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.64898/2026.12.01.770703",
+   "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.64898/2026.12.01.770703",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202610.2293.v3",
+   "title": "From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.20944/preprints202610.2293.v3",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.4324/9781042034628-14",
+   "title": "Recursive Returns",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.4324/9781042034628-14",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7741319",
+   "title": "Evidence Constrained Reconstruction of Corporate Groups with MCP and an Agent Harness",
+   "date": "2026-12-02",
+   "url": "https://doi.org/10.2139/ssrn.7741319",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "095400426c96a96f63631a26830211cc9f6a5ea1",
+   "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+   "date": "2026-12-02",
+   "url": "https://www.semanticscholar.org/paper/095400426c96a96f63631a26830211cc9f6a5ea1",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.06167v1",
+   "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+   "date": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.06167v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.06385v1",
+   "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+   "date": "2026-12-03",
+   "url": "http://arxiv.org/abs/2612.06385v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.06147",
+   "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/papers/2612.06147",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "TaoJinkai/Awesome-RSI4Science",
+   "title": "Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap.",
+   "date": "2026-12-03",
+   "url": "https://github.com/TaoJinkai/Awesome-RSI4Science",
+   "stars": 354,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "Yanyin-Guo/EVoDSH",
+   "title": "A recursive self-improvement harness that turns execution traces into inherited, verified agent workflows. Built on DeepSeek Harness.",
+   "date": "2026-12-03",
+   "url": "https://github.com/Yanyin-Guo/EVoDSH",
+   "stars": 99,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "BofangJia/LoopEngine",
+   "title": "Official implementation of LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+   "date": "2026-12-03",
+   "url": "https://github.com/BofangJia/LoopEngine",
+   "stars": 13,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "abhaymettu/ams-gate",
+   "title": "Accept step for self-improving agent loops: keep an edit only when its gain replicates on fresh cases and seeds.",
+   "date": "2026-12-03",
+   "url": "https://github.com/abhaymettu/ams-gate",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.3390/systems14121569",
+   "title": "Positioning MBSE System Architectures in the Agent Harness Towards Automated Product Development: A Scoping Review",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.3390/systems14121569",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7743760",
+   "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.2139/ssrn.7743760",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1021/bk-2026-1542.ch003",
+   "title": "Machine Learning in OPV Material Discovery",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1021/bk-2026-1542.ch003",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.65849/agrc.issue.02.2026.11024",
+   "title": "Artificial Intelligence as a New Participant in Scientific Discovery",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.65849/agrc.issue.02.2026.11024",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.07857",
+   "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/papers/2612.07857",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "NashnovaResearch/NovaHarness",
+   "title": "NovaHarness: a recursive self-improvement (RSI) framework that automatically evolves financial agent harnesses, plus the harness it evolved on FrontierFinance.",
+   "date": "2026-12-04",
+   "url": "https://github.com/NashnovaResearch/NovaHarness",
+   "stars": 18,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "beingDurgesh/Dario",
+   "title": "self evolving agent.",
+   "date": "2026-12-04",
+   "url": "https://github.com/beingDurgesh/Dario",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/ice/itmc69012.2026.11814933",
+   "title": "Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1109/ice/itmc69012.2026.11814933",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1049/cit2.70205",
+   "title": "Structured Task Solving via Modular Embodied‐Agent Harness: A Case Study on Rubik's Cube",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1049/cit2.70205",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/eiecs72464.2026.11805340",
+   "title": "Research on a Construction Method for Intelligent Agent Systems Based on Vibe Coding and Harness Engineering",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1109/eiecs72464.2026.11805340",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/eiecs72464.2026.11805815",
+   "title": "Forgetting Mechanisms in Agent State Evolution under Continual Learning",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1109/eiecs72464.2026.11805815",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/ice/itmc69012.2026.11814897",
+   "title": "Automated Discovery of Prompt Injection Vulnerabilities via Mutated Prompt Generation",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1109/ice/itmc69012.2026.11814897",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.35542/osf.io/snawz_v1",
+   "title": "Knowledge Tracing in Open-ended GenAI Conversational Assessments",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.35542/osf.io/snawz_v1",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.35542/osf.io/snawz",
+   "title": "Knowledge Tracing in Open-ended GenAI Conversational Assessments",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.35542/osf.io/snawz",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.59717/j.tirv.2026.100027",
+   "title": "Autonomous scientific discovery: Towards the next paradigm of scientific research",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.59717/j.tirv.2026.100027",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "9f8070dcc461a10bdc9cfe790d71575f3df6d8a2",
+   "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+   "date": "2026-12-04",
+   "url": "https://www.semanticscholar.org/paper/9f8070dcc461a10bdc9cfe790d71575f3df6d8a2",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "86b87a4d9982ebf759c04962fdb27e3ff4f3674a",
+   "title": "Internet of Things and Artificial Intelligence for Motor Condition Monitoring: A Review of Sensing, Edge Analytics and Language-Model Advice, 2023–2026",
+   "date": "2026-12-04",
+   "url": "https://www.semanticscholar.org/paper/86b87a4d9982ebf759c04962fdb27e3ff4f3674a",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.08441v1",
+   "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+   "date": "2026-12-05",
+   "url": "http://arxiv.org/abs/2612.08441v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "suhasagg/RecursiveAI-OS",
+   "title": "RecursiveAI OS — Recursive AI engineering research platform exploring iterative agent improvement, evaluation-driven workflow refinement, agent harness evolution and feedback-informed adaptation. Focu",
+   "date": "2026-12-05",
+   "url": "https://github.com/suhasagg/RecursiveAI-OS",
+   "stars": 1,
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "hank3149-hue/metacog-agent-kernel",
+   "title": "A metacognitive, self-evolving agent kernel: DAG planning, risk-gated actions, verification, and durable dual memory. Zero runtime dependencies, offline by default.",
+   "date": "2026-12-05",
+   "url": "https://github.com/hank3149-hue/metacog-agent-kernel",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.knosys.2026.117415",
+   "title": "SELFE: Self-Evolving Lightweight Feature Engineering",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1016/j.knosys.2026.117415",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "ba57b0381a1155af516b6debc6a1e9eedf74d50a",
+   "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+   "date": "2026-12-05",
+   "url": "https://www.semanticscholar.org/paper/ba57b0381a1155af516b6debc6a1e9eedf74d50a",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "ba9098053225e491163778fc4f16d38d8a003351",
+   "title": "Progressive Feature and Knowledge Evolution for Continuous Understanding of Complex Open Worlds by Autonomous Robots",
+   "date": "2026-12-05",
+   "url": "https://www.semanticscholar.org/paper/ba9098053225e491163778fc4f16d38d8a003351",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.10097v1",
+   "title": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence",
+   "date": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.10097v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.09751v1",
+   "title": "Beyond Generations: Toward Self-Evolving Agentic Wireless Networks",
+   "date": "2026-12-06",
+   "url": "http://arxiv.org/abs/2612.09751v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "andrewyguo/ReAgent",
+   "title": "Official code release for Self-Improving Agentic Data Generation (ReAgent)",
+   "date": "2026-12-06",
+   "url": "https://github.com/andrewyguo/ReAgent",
+   "stars": 5,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "suhasagg/CloudEvolution-OS-Self-Improving-Agentic-Cloud-Infrastructure-for-Google-Cloud",
+   "title": "Self-improving agentic cloud infrastructure platform for Google Cloud, combining Gemini, AlphaEvolve integration, evolutionary optimization, distributed experimentation, GraphRAG, ADK, MCP, A2A and ev",
+   "date": "2026-12-06",
+   "url": "https://github.com/suhasagg/CloudEvolution-OS-Self-Improving-Agentic-Cloud-Infrastructure-for-Google-Cloud",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "lucassaad/ProjetoFinalRNAP_UnB2026",
+   "title": "self-improving agent with tool patching",
+   "date": "2026-12-06",
+   "url": "https://github.com/lucassaad/ProjetoFinalRNAP_UnB2026",
+   "stars": 0,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "1680820e498aab9d798a7653561565add372b2cf",
+   "title": "Evolutionary Neuro-Fluid Morphogenesis: A Differentiable Agent-Based Framework for Open-Ended Behavioral Adaptation in Mass-Conserving Cellular Automata",
+   "date": "2026-12-06",
+   "url": "https://www.semanticscholar.org/paper/1680820e498aab9d798a7653561565add372b2cf",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.11277v1",
+   "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+   "date": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.11277v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.11856v1",
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "date": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.11856v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.10515v1",
+   "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+   "date": "2026-12-07",
+   "url": "http://arxiv.org/abs/2612.10515v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.11856",
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "date": "2026-12-07",
+   "url": "https://huggingface.co/papers/2612.11856",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.11567",
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+   "date": "2026-12-07",
+   "url": "https://huggingface.co/papers/2612.11567",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "github",
+   "id": "voyager67/Recursive-Self-Improvement-Skills",
+   "title": "An open-source Python framework for bounded recursive self-improvement in AI agents: contract-verified skill evolution, sandboxed execution, L0–L3 meta-optimization, regression-gated evaluation, versi",
+   "date": "2026-12-07",
+   "url": "https://github.com/voyager67/Recursive-Self-Improvement-Skills",
+   "stars": 14,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "llm-ml/AgentCR",
+   "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+   "date": "2026-12-07",
+   "url": "https://github.com/llm-ml/AgentCR",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "plusnli/Forth-and-Back",
+   "title": "Code for the paper \"Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-propagated Failure Attribution\"",
+   "date": "2026-12-07",
+   "url": "https://github.com/plusnli/Forth-and-Back",
+   "stars": 2,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/icacte71042.2026.11809380",
+   "title": "Design and Implementation of an Agent Application Platform Supporting Human-Agent Collaborative Evolution",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1109/icacte71042.2026.11809380",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.14357/08696527260405",
+   "title": "AUTOMATED PEER REVIEW OF SCIENTIFIC PAPERS",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.14357/08696527260405",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "ee0eeccf4e9c737cc1677cdd70c687f33f16b053",
+   "title": "TriCal: Joint Risk-Controlled Calibration of Sampling and Prediction Sets for Open-Ended Language Generation",
+   "date": "2026-12-07",
+   "url": "https://www.semanticscholar.org/paper/ee0eeccf4e9c737cc1677cdd70c687f33f16b053",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "e065f201e6dd8adedbefa90518dee72844f5e387",
+   "title": "Identifying themes in open-ended survey responses using BERTopic: A tutorial for behavioral, social, and educational researchers",
+   "date": "2026-12-07",
+   "url": "https://www.semanticscholar.org/paper/e065f201e6dd8adedbefa90518dee72844f5e387",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.13193v1",
+   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.13193v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12962v1",
+   "title": "CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12962v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12927v1",
+   "title": "Structured Experience Distillation for VLA Self-Improvement",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12927v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12732v1",
+   "title": "ASGM: Agent System Gödel Machine",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12732v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12673v1",
+   "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12673v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.13251v1",
+   "title": "When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.13251v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12814v1",
+   "title": "AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12814v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12902v1",
+   "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12902v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12580v1",
+   "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12580v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.12383v1",
+   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+   "date": "2026-12-08",
+   "url": "http://arxiv.org/abs/2612.12383v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.12838",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "date": "2026-12-08",
+   "url": "https://huggingface.co/papers/2612.12838",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.12962",
+   "title": "CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs",
+   "date": "2026-12-08",
+   "url": "https://huggingface.co/papers/2612.12962",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "kevinlupera/strands-stash-dreaming",
+   "title": "A self-improving agent: dreaming on Strands Stash vs a stateless baseline, Amazon Nova 2 Lite",
+   "date": "2026-12-08",
+   "url": "https://github.com/kevinlupera/strands-stash-dreaming",
+   "stars": 1,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "BoundaryML/agent-workshop",
+   "title": "Workshop: build a self-improving agent with BAML",
+   "date": "2026-12-08",
+   "url": "https://github.com/BoundaryML/agent-workshop",
+   "stars": 0,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "shannonycj/exp-self-improving-agents",
+   "title": "Experiments on self-improving agents",
+   "date": "2026-12-08",
+   "url": "https://github.com/shannonycj/exp-self-improving-agents",
+   "stars": 0,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "theguysaccount/substrate-releases",
+   "title": "Public macOS (.dmg) and Windows (.exe) preview installers for Substrate — a self-evolving agent harness you entirely own and operate.",
+   "date": "2026-12-08",
+   "url": "https://github.com/theguysaccount/substrate-releases",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1177/194376765400800505",
+   "title": "Adapted Two Harness Table Loom <sup/>",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1177/194376765400800505",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1177/194376767502900606",
+   "title": "The Pavlik Harness for Congenital Dislocated Hips",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1177/194376767502900606",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7758678",
+   "title": "LLM-Assisted Trading Strategy Search: Validation and the Limits of Automated Alpha Discovery",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.2139/ssrn.7758678",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.geb.2026.104093",
+   "title": "Open-ended matching with and without markets",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1016/j.geb.2026.104093",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.apenergy.2026.129403",
+   "title": "Decoding data value in learning: An optimizer-aware framework for safety and health diagnosis",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129403",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.3788/delf.26001",
+   "title": "Light facility data: from open sharing to scientific discovery",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.3788/delf.26001",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.15369v1",
+   "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+   "date": "2026-12-09",
+   "url": "http://arxiv.org/abs/2612.15369v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.15249v1",
+   "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+   "date": "2026-12-09",
+   "url": "http://arxiv.org/abs/2612.15249v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.15230v1",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "date": "2026-12-09",
+   "url": "http://arxiv.org/abs/2612.15230v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.14864v1",
+   "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+   "date": "2026-12-09",
+   "url": "http://arxiv.org/abs/2612.14864v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.14114v1",
+   "title": "Preserving Task Principles in Recursive Self-Play",
+   "date": "2026-12-09",
+   "url": "http://arxiv.org/abs/2612.14114v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.14114",
+   "title": "Preserving Task Principles in Recursive Self-Play",
+   "date": "2026-12-09",
+   "url": "https://huggingface.co/papers/2612.14114",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.15352",
+   "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+   "date": "2026-12-09",
+   "url": "https://huggingface.co/papers/2612.15352",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "DeepNeuron/open-recursion",
+   "title": "An open-source framework for recursive self-improvement, verifiable intelligence evolution, and autonomous scientific discovery. Toward recursive superintelligence. Human–AI coevolution, mutual flouri",
+   "date": "2026-12-09",
+   "url": "https://github.com/DeepNeuron/open-recursion",
+   "stars": 291,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "hypervolve-ai/rsi-compass",
+   "title": "Evaluation suite and RSI leaderboard for autonomous research and recursive self-improvement",
+   "date": "2026-12-09",
+   "url": "https://github.com/hypervolve-ai/rsi-compass",
+   "stars": 29,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "redai-studio/RedRSI-RL",
+   "title": "Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+   "date": "2026-12-09",
+   "url": "https://github.com/redai-studio/RedRSI-RL",
+   "stars": 19,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "James19890801/agent-harness-evolution",
+   "title": "Dialectical analysis of Agent = LLM + Harness: what LLM eats vs what thickens in enterprise context and deterministic boundaries",
+   "date": "2026-12-09",
+   "url": "https://github.com/James19890801/agent-harness-evolution",
+   "stars": 0,
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/s13347-026-01248-5",
+   "title": "Towards Portable Specification of the Agent Harness",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s13347-026-01248-5",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/milcom67113.2026.11820099",
+   "title": "Benchmarking Large Language Models on Industrial Control System Capture-the-Flag Challenges with a Multi-Agent Harness",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1109/milcom67113.2026.11820099",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.4324/9781042056170-6",
+   "title": "Open-ended Commitment – Science, Technology and Medical Care",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.4324/9781042056170-6",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31234/ru75y",
+   "title": "Cross-linguistically decoding (pseudo-)word valence from open-ended responses",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.31234/ru75y",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31234/ru75y_v1",
+   "title": "Cross-linguistically decoding (pseudo-)word valence from open-ended responses",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.31234/ru75y_v1",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.jpsychires.2026.11.051",
+   "title": "Machine learning driven omic biomarker discovery for major depressive disorder: A systematic review and meta-analysis",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1016/j.jpsychires.2026.11.051",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.22318/cscl2005.541",
+   "title": "Supporting collaborative discovery learning by presenting a tool",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.22318/cscl2005.541",
+   "matched": [
+    "meta-learning optimizer discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.17160/josha.13.6.1201",
+   "title": "Spotlight on AI Agents, Scientific Discovery and the Future of Research",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.17160/josha.13.6.1201",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "b83f2bbcd90d4123aad9521ce2bf4c1c146da441",
+   "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+   "date": "2026-12-09",
+   "url": "https://www.semanticscholar.org/paper/b83f2bbcd90d4123aad9521ce2bf4c1c146da441",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.17333v1",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "date": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.17333v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.16674v1",
+   "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+   "date": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16674v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.16642v1",
+   "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+   "date": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16642v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.16214v1",
+   "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+   "date": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16214v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.16000v2",
+   "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+   "date": "2026-12-10",
+   "url": "http://arxiv.org/abs/2612.16000v2",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.17171",
+   "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+   "date": "2026-12-10",
+   "url": "https://huggingface.co/papers/2612.17171",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "ocellio-app/ocellio",
+   "title": "Self-improving, agent-first knowledge graph on PostgreSQL + pgvector",
+   "date": "2026-12-10",
+   "url": "https://github.com/ocellio-app/ocellio",
+   "stars": 0,
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "YutoShibata07/AgenticHHI",
+   "title": "Project page: AgenticHHI, self-evolving agentic generation of physics-verified 3D humanoid character interactions",
+   "date": "2026-12-10",
+   "url": "https://github.com/YutoShibata07/AgenticHHI",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1016/j.patcog.2026.115512",
+   "title": "SR-AGENTS: Cognitive decoupling for autonomous scientific equation discovery",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.1016/j.patcog.2026.115512",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.68207/tydz1368",
+   "title": "Autonomous Scientific Discovery: AI That Invents Things",
+   "date": "2026-12-10",
+   "url": "https://doi.org/10.68207/tydz1368",
+   "matched": [
+    "automated scientific discovery agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "c00222b5c6f85e25d2d240c8b604764cc12add9d",
+   "title": "From Tourists’ Open-Ended Requests to Personalized Attraction Recommendation: Semantic Parsing and Attraction Knowledge Matching",
+   "date": "2026-12-10",
+   "url": "https://www.semanticscholar.org/paper/c00222b5c6f85e25d2d240c8b604764cc12add9d",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.18215v1",
+   "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18215v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.18163v1",
+   "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.18163v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": true
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.19209v1",
+   "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+   "date": "2026-12-11",
+   "url": "http://arxiv.org/abs/2612.19209v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.18043",
+   "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/papers/2612.18043",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.18323",
+   "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/papers/2612.18323",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7813780",
+   "title": "Training AI to Exercise Judgment on Hard Problems A Court for Recursive Self-Improvement",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.2139/ssrn.7813780",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/978-3-032-46902-1_42",
+   "title": "A Self-Play Deep Reinforcement Learning Framework for Negotiation Agents",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1007/978-3-032-46902-1_42",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "1fe7d3797d27d3c364becd74475a08a3e9ebdfe3",
+   "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+   "date": "2026-12-11",
+   "url": "https://www.semanticscholar.org/paper/1fe7d3797d27d3c364becd74475a08a3e9ebdfe3",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.20086",
+   "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/papers/2612.20086",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7778699",
+   "title": "MarketMind: Evolution, Recursive Self-Improvement (RSI) and the Search for a Learning Trader",
+   "date": "2026-12-12",
+   "url": "https://doi.org/10.2139/ssrn.7778699",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.20375v1",
+   "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
+   "date": "2026-12-13",
+   "url": "http://arxiv.org/abs/2612.20375v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.21080v1",
+   "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+   "date": "2026-12-13",
+   "url": "http://arxiv.org/abs/2612.21080v1",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.20339v1",
+   "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+   "date": "2026-12-13",
+   "url": "http://arxiv.org/abs/2612.20339v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "Ytydt-Reuz/WB-RSI",
+   "title": "Official repository of paper \"WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation\"",
+   "date": "2026-12-13",
+   "url": "https://github.com/Ytydt-Reuz/WB-RSI",
+   "stars": 13,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "SauravP97/auto_harness",
+   "title": "A self evolving Agentic Harness authored by AI",
+   "date": "2026-12-13",
+   "url": "https://github.com/SauravP97/auto_harness",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.23467v1",
+   "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.23467v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.22689v1",
+   "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.22689v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.22670v1",
+   "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.22670v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.22613v1",
+   "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.22613v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.21970v1",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.21970v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.21771v1",
+   "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.21771v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.21750v1",
+   "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.21750v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.21257v1",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "date": "2026-12-14",
+   "url": "http://arxiv.org/abs/2612.21257v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.21257",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "date": "2026-12-14",
+   "url": "https://huggingface.co/papers/2612.21257",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "TsinghuaJunYin/Awesome-Recursive-Self-Improvement",
+   "title": "",
+   "date": "2026-12-14",
+   "url": "https://github.com/TsinghuaJunYin/Awesome-Recursive-Self-Improvement",
+   "stars": 16,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh",
+   "title": "",
+   "date": "2026-12-14",
+   "url": "https://github.com/TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh",
+   "stars": 10,
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "HKUST-KnowComp/MLEvolver",
+   "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+   "date": "2026-12-14",
+   "url": "https://github.com/HKUST-KnowComp/MLEvolver",
+   "stars": 9,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202612.1353.v1",
+   "title": "FlashRSI: A Unified Framework for Agent Recursive Self-Improvement",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.20944/preprints202612.1353.v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.2139/ssrn.7813419",
+   "title": "Financial Guardrails as a Complement to Pacing: Arbitrage Feedback in Models of Recursive Self-Improvement",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.2139/ssrn.7813419",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1515/me-2026-3006",
+   "title": "The Open-Round Model of Evolution",
+   "date": "2026-12-14",
+   "url": "https://doi.org/10.1515/me-2026-3006",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.25122v1",
+   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.25122v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.25282v1",
+   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.25282v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.24958v1",
+   "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24958v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.24235v1",
+   "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24235v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.24105v1",
+   "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.24105v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.23954v1",
+   "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.23954v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.23921v1",
+   "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.23921v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.23623v1",
+   "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+   "date": "2026-12-15",
+   "url": "http://arxiv.org/abs/2612.23623v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "huggingface",
+   "id": "2612.24873",
+   "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+   "date": "2026-12-15",
+   "url": "https://huggingface.co/papers/2612.24873",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "mlvlab/VideoFoundry",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "date": "2026-12-15",
+   "url": "https://github.com/mlvlab/VideoFoundry",
+   "stars": 2,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "couturierc/inference-harness-radar",
+   "title": "Interactive literature radar: inference optimization, recursive self-improvement (RSI), and self-evolving agent harnesses (60 public arXiv papers, 2025-2026)",
+   "date": "2026-12-15",
+   "url": "https://github.com/couturierc/inference-harness-radar",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0631",
+   "title": "Recursive Agent Optimization",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0631",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0850",
+   "title": "Combee: Scaling Parallel Prompt Learning for Self-Improving LLM Agents",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0850",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087201-0146",
+   "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087201-0146",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087200-0097",
+   "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087200-0097",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0492",
+   "title": "Improving Language Agents through BREW: Bootstrapping expeRientially-learned Environmental knoWledge",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0492",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.18522/2311-3103-2026-5-262-275",
+   "title": "IMPROVING ROBUSTNESS OF RL AGENTS UNDER OBSERVATION DELAYS USING DYNAMIC MODELS",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.18522/2311-3103-2026-5-262-275",
+   "matched": [
+    "self-improving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1007/s11704-026-61123-6",
+   "title": "Agent systems with harness engineering: a systematic survey",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1007/s11704-026-61123-6",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.20944/preprints202604.0428.v4",
+   "title": "Agent Harness for Large Language Model Agents: A Survey",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.20944/preprints202604.0428.v4",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087201-0180",
+   "title": "Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087201-0180",
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0004",
+   "title": "Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0004",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0028",
+   "title": "FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0028",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/acp70761.2026.11823813",
+   "title": "A Self-Evolving Harness Engineering Framework for LLM Agents in Autonomous Optical Networks",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1109/acp70761.2026.11823813",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0224",
+   "title": "PolicyBank: Evolving Policy Understanding for LLM Agents",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0224",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0206",
+   "title": "Self-Evolving Curriculum for LLM Reasoning",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0206",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087201-0120",
+   "title": "Self-Evolving Critique Abilities in Large Language Models",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087201-0120",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087201-0115",
+   "title": "DoomArena: A framework for Testing AI Agents Against Evolving Security Threats",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087201-0115",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1038/s41598-026-78931-2",
+   "title": "Effective automated mobile application testing approach utilizing Beluga Whale Optimization algorithm",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.1038/s41598-026-78931-2",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0414",
+   "title": "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0414",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0094",
+   "title": "EvoLen: Evolution-Guided Tokenization for DNA Language Model",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0094",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0025",
+   "title": "Bagpiper: Solving Open-Ended Audio Tasks via Rich Captions",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0025",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087201-0007",
+   "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087201-0007",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0293",
+   "title": "Activation Steering for Aligned Open-ended Generation without Sacrificing Coherence",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0293",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.52202/087202-0488",
+   "title": "SALA: Syntax-Aware Logit Adjustment for Open-Ended Text Generation",
+   "date": "2026-12-15",
+   "url": "https://doi.org/10.52202/087202-0488",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "2c75ee8fefa6bd3eb36c212217627a6fe7ac1f76",
+   "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+   "date": "2026-12-15",
+   "url": "https://www.semanticscholar.org/paper/2c75ee8fefa6bd3eb36c212217627a6fe7ac1f76",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.25745v1",
+   "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+   "date": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.25745v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.25663v1",
+   "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+   "date": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.25663v1",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "arxiv",
+   "id": "2612.25716v1",
+   "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+   "date": "2026-12-16",
+   "url": "http://arxiv.org/abs/2612.25716v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "joe1chief/pi-sre-rsi",
+   "title": "Python SRE agent harness evolution with pi, GEPA and paired evaluation.",
+   "date": "2026-12-16",
+   "url": "https://github.com/joe1chief/pi-sre-rsi",
+   "stars": 0,
+   "matched": [
+    "agent harness evolution"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "ababdotai/Mobius",
+   "title": "Recursively self-evolving agents.",
+   "date": "2026-12-16",
+   "url": "https://github.com/ababdotai/Mobius",
+   "stars": 0,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.66224/qjoe.42.2.149",
+   "title": "A Model for Elementary School Teachers’ Self-improvement",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.66224/qjoe.42.2.149",
+   "matched": [
+    "recursive self-improvement"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.1109/temscon-aspac69489.2026.11832881",
+   "title": "Evolving LLM Agents in Supply Chain",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1109/temscon-aspac69489.2026.11832881",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.21203/rs.3.rs-11935287/v1",
+   "title": "Generative World Models and Continual Reinforcement Learning for Self-Evolving Autonomous Agents in Open-World Digital Twins",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.21203/rs.3.rs-11935287/v1",
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.64898/2026.12.13.773678",
+   "title": "An Evolutionary Algorithm for the Discovery and Refinement of Gene Regulatory Networks",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.64898/2026.12.13.773678",
+   "matched": [
+    "automated algorithm discovery"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31234/7kzpu_v1",
+   "title": "Open-Ended Items in Experience Sampling Methodology: A Qualitative Approach",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.31234/7kzpu_v1",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "crossref",
+   "id": "10.31234/7kzpu",
+   "title": "Open-Ended Items in Experience Sampling Methodology: A Qualitative Approach",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.31234/7kzpu",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "github",
+   "id": "jiangjyjy/CoEvo-ET",
+   "title": "CoEvo-ET: Simulator Verifiers Mislead Self-Evolving Agents in Cryo-ET",
+   "date": "2026-12-17",
+   "url": "https://github.com/jiangjyjy/CoEvo-ET",
+   "stars": 1,
+   "matched": [
+    "self-evolving agents"
+   ],
+   "already_in_systems": false
+  },
+  {
+   "source": "semanticscholar",
+   "id": "8feff1df1f72bc10bef60ea6c5fbe3b4bad38669",
+   "title": "Bridge-RoadLM: Building a Domain-Adapted Large Language Model for Bridge Pavement Maintenance Based on Authoritative Specification Corpora and Efficient Parameter Fine-Tuning",
+   "date": "2027-02-01",
+   "url": "https://www.semanticscholar.org/paper/8feff1df1f72bc10bef60ea6c5fbe3b4bad38669",
+   "matched": [
+    "open-ended evolution language model"
+   ],
+   "already_in_systems": false
+  }
+ ]
+}

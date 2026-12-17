@@ -21,9 +21,24 @@
   {
    "id": "competitors",
    "file": "competitors/COMPETITOR_INTELLIGENCE_REPORT.md",
-   "state": "version 1",
-   "papers": 16,
-   "repositories": 14
+   "state": "version 2",
+   "papers": 25,
+   "repositories": 21
+  },
+  {
+   "id": "observatory",
+   "file": "observatory/systems.json",
+   "state": "25 systems; first scan 362 unread leads"
+  },
+  {
+   "id": "reproduction-matrix",
+   "file": "competitors/REPRODUCTION_MATRIX.md",
+   "state": "18 published objects checked; no competitor result reproduced"
+  },
+  {
+   "id": "invention-registry",
+   "file": "INVENTION_REGISTRY.json",
+   "state": "3 proposals, none tested"
   },
   {
    "id": "weaknesses",

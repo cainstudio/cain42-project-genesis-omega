@@ -9,7 +9,10 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 |---|---|
 | [Mission](MISSION.md) | Extended 17 December by the owner's Genesis ∞ directive |
 | [Qualification ladder](QUALIFICATION_LADDER.md): eight levels, and what first, second and third order mean | Public before any IMPROVER-1 final score was opened |
-| [Competitor report](competitors/COMPETITOR_INTELLIGENCE_REPORT.md): 16 papers, 14 repositories | Version 1. **On this question CAIN-42 is behind Hyperagents**, which reports a positive same-start result |
+| [Competitor report](competitors/COMPETITOR_INTELLIGENCE_REPORT.md), version 2 | 25 papers. **On whether the improver improves, CAIN-42 is behind three systems that report positive same-start results** |
+| [Research observatory](observatory/README.md) | 25 systems as data, and a scanner over six public sources. First scan: 362 leads, unread |
+| [Reproduction matrix](competitors/REPRODUCTION_MATRIX.md) | 18 published FunSearch and AlphaEvolve objects checked exactly: all correct. **No competitor's self-improvement result reproduced** |
+| [Invention registry](INVENTION_REGISTRY.json) | 3 proposals, none tested. None is called original |
 | [Known weaknesses](BOTTLENECKS.md): what earlier studies already explained, and what is still open | Version 1 |
 | [Design review of the two improver tests](reviews/REVIEW_V15_before_freeze.md) | Done before any final run. It found a random-number flaw in one test, since fixed |
 | [Independent scorer and hidden seed](reviews/rescore/COMMITMENT.md) for the lead improver test | Fixed before any final run. The first scorer had a bug: see [Correction 1](reviews/rescore/CORRECTION_1.md) |
