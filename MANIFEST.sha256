@@ -33,6 +33,8 @@ f2ebd3fb409e36915c4694a8e6ba39f3c1fa98917c916aecc9f758a2c3f29403  ./observatory/
 fddca3282e71b3e709c0351f083c5d8c4e94ba32b0c5b86e50240390216be912  ./reviews/rescore/ADDENDUM_2.md
 3032e35bb8b276885b453a9405b3d9979b95263eaca00f90342767f259c831ca  ./reviews/rescore/COMMITMENT.md
 01714e1b2952063495d9aea3a9b5963aa07cfd45b2249a1f7c76e721962278e9  ./reviews/rescore/CORRECTION_1.md
+327c7a88b51e405d7afec6ac6fd7e5dca9b011882643cbe11de5db0d08d0c732  ./reviews/rescore/LOCK.md
+b4c65344fa2731e074d36283318fdbf0576679d9ec1beb5b2b051ab76c7a008e  ./reviews/rescore/LOCKED.sha256
 8ac7b5de5cba2946fbfd3cbc9bba70df96ef2a7f1bde5e2ff8a523b7c12c2928  ./reviews/rescore/crosscheck.cpp
 20bb7d70a3ea175600e2c1dc8c83073383d062004c61a3bc60bda44aa281161c  ./reviews/rescore/final.sh
 f09de84201b4016ef5c3f26043463fced58eddeac17baaa5481ace637cf60bf6  ./reviews/rescore/rescore.cpp
