@@ -1,0 +1,8 @@
+{"project":"CAIN-42 Project Genesis Omega","updated":"2026-12-17","status":{"AGI":"NOT ESTABLISHED","RSI":"EXPERIMENTAL","LEVEL_E":"NOT ESTABLISHED"},
+"records":[
+{"id":"mission","file":"MISSION.md","state":"fixed"},
+{"id":"competitors","file":"competitors/COMPETITOR_INTELLIGENCE_REPORT.md","state":"version 1","papers":16,"repositories":14},
+{"id":"weaknesses","file":"BOTTLENECKS.md","state":"version 1"},
+{"id":"improver-test-review","file":"reviews/REVIEW_V15_before_freeze.md","state":"done before any final run"},
+{"id":"improver-tests","state":"in development","final_runs_started":false},
+{"id":"ext-1","description":"frozen improvers tune a solver for the public RSI-Exam task feeder_phase_impedance_inversion","state":"in development","sealed_scorer_used":false}]}
