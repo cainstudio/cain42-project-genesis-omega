@@ -1,0 +1,17 @@
+GATE
+CAPH-CAP0            mean +2.13 points [+1.49, +2.72]  up 22 down 2 same 0  sd 1.54  p 0.0000  Holm 0.0000  SUPPORTED
+PRIMARY (P1, P2)
+CAP8-CAP0            mean +1.31 points [+0.51, +2.14]  up 18 down 6 same 0  sd 2.05  p 0.0024  Holm 0.0049  SUPPORTED
+CAP8-CAPF            mean -0.51 points [-1.43, +0.43]  up 10 down 13 same 1  sd 2.37  p 0.8467  Holm 0.8467  NOT SUPPORTED
+SECONDARY (S1, S4, S5, S6, then S2, S3 on sealed kinds)
+A8-I0 [0,1]          mean +5.13 points [+4.02, +6.26]  up 24 down 0 same 0  sd 2.89  p 0.0000  Holm 0.0000  SUPPORTED
+A8-F8 [0,1]          mean +0.36 points [-1.00, +1.80]  up 10 down 13 same 1  sd 3.58  p 0.3127  Holm 0.6254  NOT SUPPORTED
+CAP8-CAP4 [0,1]      mean +0.65 points [+0.11, +1.22]  up 12 down 5 same 7  sd 1.40  p 0.0160  Holm 0.0528  NOT SUPPORTED
+CAP8-LONG [0,1]      mean +0.24 points [-1.08, +1.57]  up 13 down 10 same 1  sd 3.38  p 0.3636  Holm 0.6254  NOT SUPPORTED
+A8-I0 [2,3,4]        mean +4.07 points [+3.24, +4.95]  up 24 down 0 same 0  sd 2.16  p 0.0000  Holm 0.0000  SUPPORTED
+CAP8-CAP0 [2,3,4]    mean +0.83 points [+0.16, +1.51]  up 17 down 7 same 0  sd 1.71  p 0.0132  Holm 0.0528  NOT SUPPORTED
+NO VERDICT, for context
+CAP8-CAPH            mean -0.81 points [-1.65, +0.09]  up 8 down 16 same 0  sd 2.21
+CAPR-CAP0            mean +0.95 points [+0.37, +1.53]  up 16 down 8 same 0  sd 1.48
+HAND-I0              mean +3.66 points [+3.30, +4.01]  up 24 down 0 same 0  sd 0.89
+LONG-CAP0            mean +1.07 points [-0.05, +2.21]  up 11 down 12 same 1  sd 2.87

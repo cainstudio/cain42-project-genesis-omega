@@ -1,0 +1,3 @@
+ADDENDUM comparison A8-LONG, new worlds then sealed kinds
+A8-LONG              mean +3.19 points [+1.54, +4.87]  up 19 down 5 same 0  sd 4.25  p 0.0007  Holm 0.0007  SUPPORTED
+A8-LONG              mean +2.17 points [+0.74, +3.57]  up 18 down 6 same 0  sd 3.55  p 0.0036  Holm 0.0036  SUPPORTED

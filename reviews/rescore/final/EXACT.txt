@@ -1,0 +1,21 @@
+Study's own scoring
+C1 mean +1.8906  exact p 0.00000  corrected 0.00000
+P1 mean +0.9992  exact p 0.00731  corrected 0.01463
+P2 mean -0.6910  exact p 0.93045  corrected 0.93045
+S1 mean +4.3575  exact p 0.00000  corrected 0.00000
+S2 mean +4.1469  exact p 0.00000  corrected 0.00000
+S3 mean +0.7674  exact p 0.01899  corrected 0.07595
+S4 mean -0.1512  exact p 0.58303  corrected 1.00000
+S5 mean +0.5321  exact p 0.02439  corrected 0.07595
+S6 mean -0.1836  exact p 0.60995  corrected 1.00000
+
+Independent scoring
+C1 mean +2.1261  exact p 0.00000  corrected 0.00000
+P1 mean +1.3124  exact p 0.00234  corrected 0.00468
+P2 mean -0.5074  exact p 0.84645  corrected 0.84645
+S1 mean +5.1315  exact p 0.00000  corrected 0.00000
+S2 mean +4.0676  exact p 0.00000  corrected 0.00000
+S3 mean +0.8307  exact p 0.01302  corrected 0.05209
+S4 mean +0.3632  exact p 0.31293  corrected 0.62587
+S5 mean +0.6539  exact p 0.01575  corrected 0.05209
+S6 mean +0.2389  exact p 0.36563  corrected 0.62587

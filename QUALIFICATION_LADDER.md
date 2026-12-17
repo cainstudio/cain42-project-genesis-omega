@@ -52,3 +52,9 @@ Every level needs a plan published before the final run, fresh seeds, the pass m
 - Two development lineages gave S1 +5.6 points, P1 +0.1 and S6 -4.0. Level 5 therefore looked likely and level 6 unlikely. S2 had never been run.
 - The standings for levels 1 to 4 describe finished studies. Their criteria were written afterwards, so they are not advance tests.
 - Claude, an AI agent, wrote the criteria, the engines and the worlds.
+
+## Outcome, added 17 December 2026 after both scorings were locked
+Everything above is unchanged since it was published at 51f21fa. [IMPROVER-1 result](reviews/rescore/RESULTS.md): C1, S1 and S2 supported; P1, P2, S3, S4, S5 and S6 not supported.
+
+- **Level 5 is met, and the gain is not credited to self-editing,** because S4 is not supported.
+- **Level 6 is not met.** P1, P2, S5 and S6 would all be needed. P1 missed its pass mark by 0.0008 points in one scoring; P2 was negative in both.

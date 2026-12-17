@@ -79,10 +79,12 @@
   },
   {
    "id": "improver-tests",
-   "state": "IMPROVER-1 plan frozen 2026-12-17T01:52Z, 24 final lineages; sister test paused",
+   "state": "IMPROVER-1 finished 2026-12-17: C1, S1, S2 supported; P1, P2, S3, S4, S5, S6 not supported. Level 5 met, not credited to self-editing. Sister test paused",
    "final_runs_started": true,
    "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
-   "plan_commit": "47b0169a8cf665d26926dda14c40a78b3ccee483"
+   "plan_commit": "47b0169a8cf665d26926dda14c40a78b3ccee483",
+   "independent_result_file": "reviews/rescore/RESULTS.md",
+   "file": "reviews/rescore/RESULTS.md"
   },
   {
    "id": "ext-1",
