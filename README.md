@@ -11,7 +11,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 | [Competitor report](competitors/COMPETITOR_INTELLIGENCE_REPORT.md): 16 papers, 14 repositories | Version 1. **On this question CAIN-42 is behind Hyperagents**, which reports a positive same-start result |
 | [Known weaknesses](BOTTLENECKS.md): what earlier studies already explained, and what is still open | Version 1 |
 | [Design review of the two improver tests](reviews/REVIEW_V15_before_freeze.md) | Done before any final run. It found a random-number flaw in one test, since fixed |
-| [Independent scorer and hidden seed](reviews/rescore/COMMITMENT.md) for the lead improver test | Fixed before any final run |
+| [Independent scorer and hidden seed](reviews/rescore/COMMITMENT.md) for the lead improver test | Fixed before any final run. The first scorer had a bug: see [Correction 1](reviews/rescore/CORRECTION_1.md) |
 | Two same-start improver tests | In development. No final run yet |
 | Outside benchmark: the improvers tune a method on one public RSI-Exam task | In development. The sealed scorer has not been used |
 

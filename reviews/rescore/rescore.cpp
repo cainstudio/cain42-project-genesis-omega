@@ -110,7 +110,7 @@ int main(int c, char** v) {
   if (c == 3 && !strcmp(v[1], "selftest")) { Stream r(424242); for (int i = 0; i < atoi(v[2]); i++) { Vec P(22); for (float& x : P) x = float(r.unit()); for (int k = 0; k < 5; k++) printf("%d %d %.12f\n", i, k, gain(P, k, 4600 + i, 500, 2)); } return 0; }
   if (c < 6) return 2; const u64 secret = strtoull(v[2], 0, 10); const int W = atoi(v[3]), B = atoi(v[4]); std::ifstream f(v[1]); std::string line; std::map<std::string, std::vector<double>> seen;
   while (getline(f, line)) { std::stringstream s(line); std::string name, lin, word; s >> name >> lin; size_t at = line.find("genome="); if (at == std::string::npos || name.rfind("raw", 0) == 0) continue; Vec P; std::stringstream g(line.substr(at + 7)); while (getline(g, word, ',') && word.find('#') == std::string::npos) P.push_back(strtof(word.c_str(), 0)); if (P.size() != 22) { fprintf(stderr, "bad genome in %s\n", name.c_str()); return 3; }
-    std::string key = line.substr(at, line.find('#') - at); std::vector<double>& res = seen[key];
+    std::string key = lin + ' ' + line.substr(at, line.find('#') - at); /* worlds depend on the lineage, so the cache must too */ std::vector<double>& res = seen[key];
     if (res.empty()) for (int a = 5; a < c; a++) for (int w = 0; w < W; w++) res.push_back(gain(P, atoi(v[a]), combine(combine(secret, atoll(lin.c_str())), atoi(v[a]) * 1000000ull + w), B, 11));
     size_t i = 0; for (int a = 5; a < c; a++) for (int w = 0; w < W; w++) printf("%s %s %s %d %.8f\n", name.c_str(), lin.c_str(), v[a], w, res[i++]); fflush(stdout); }
 }

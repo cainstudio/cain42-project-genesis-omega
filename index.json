@@ -35,6 +35,11 @@
    "state": "fixed before any final run"
   },
   {
+   "id": "rescore-correction-1",
+   "file": "reviews/rescore/CORRECTION_1.md",
+   "state": "corrects rescore-commitment; before any final run"
+  },
+  {
    "id": "improver-tests",
    "state": "in development",
    "final_runs_started": false
